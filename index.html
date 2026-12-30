@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Патрик: Капустный забег</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <canvas id="world"></canvas>
+  <div class="topbar">
+    <div class="brand"><span class="brand-icon">🥬</span><div><b>ПАТРИК</b><small>КАПУСТНЫЙ ЗАБЕГ</small></div></div>
+    <div class="stats">
+      <div class="stat"><small>КАПУСТА</small><b id="score">0</b></div>
+      <div class="stat"><small>РЕКОРД</small><b id="best">0</b></div>
+      <div class="stat"><small>УРОВЕНЬ</small><b id="level">1</b></div>
+    </div>
+    <button id="pauseBtn" class="icon-btn" aria-label="Пауза">Ⅱ</button>
+  </div>
+  <div id="toast" class="toast"></div>
+  <div id="startScreen" class="screen">
+    <div class="panel hero">
+      <div class="eyebrow">ПРЕДСТАВЛЯЕТ</div>
+      <div class="hero-emoji">🐰🥬</div>
+      <h1>ПАТРИК:<br><em>КАПУСТНЫЙ ЗАБЕГ</em></h1>
+      <p>Самый шустрый кролик огорода отправился за легендарной капустой!</p>
+      <button id="playBtn" class="main-btn">НАЧАТЬ ЗАБЕГ <span>➜</span></button>
+      <div class="hint">← → дорожка · ↑ прыжок · ↓ скольжение</div>
+    </div>
+  </div>
+  <div id="pauseScreen" class="screen hidden">
+    <div class="panel compact"><div class="hero-emoji">⏸️</div><h2>ПЕРЕДЫШКА</h2><p>Патрик ждёт продолжения!</p><button id="resumeBtn" class="main-btn">ПРОДОЛЖИТЬ</button><button id="restartBtn" class="quiet-btn">Начать заново</button></div>
+  </div>
+  <div id="gameOverScreen" class="screen hidden">
+    <div class="panel compact"><div class="hero-emoji">🐰💫</div><h2>ЗАБЕГ ОКОНЧЕН</h2><p>Патрик собрал <b id="finalScore">0</b> кочанов!</p><button id="againBtn" class="main-btn">ЕЩЁ РАЗ</button><button id="shareBtn" class="quiet-btn">Поделиться результатом</button></div>
+  </div>
+  <div class="bottom-hint">Собирай капусту • перепрыгивай грядки • проскальзывай под воротами</div>
+  <div class="touch-controls">
+    <button data-action="left">←</button><button data-action="jump">↑</button><button data-action="slide">↓</button><button data-action="right">→</button>
+  </div>
+</div>
+<script type="module" src="game.js"></script>
+</body></html>
